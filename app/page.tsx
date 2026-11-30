@@ -249,7 +249,7 @@ const startResize = (
   return (
     <main className="app-shell">
       <header className="topbar">
-        <a className="brand" href="/"><img src="/streamplex-logo.png" alt="StreamPlex" className="brand-logo" /></a>
+        <a className="brand" href="#"><span className="brand-mark"><MonitorPlay size={19} /></span><span>Stream<span className="brand-accent">Plex</span></span></a>
         <div className="topbar-right"><span className="status-dot" /> <span>Adesh Mandawale</span></div>
       </header>
 

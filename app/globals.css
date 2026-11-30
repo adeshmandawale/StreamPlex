@@ -14,7 +14,6 @@ button:disabled { opacity:.4; cursor:not-allowed; }
 .brand { display:flex; gap:10px; align-items:center; text-decoration:none; color:#43A047; font-size:20px; font-weight:800; letter-spacing:-.8px; }
 .brand-mark { width:32px; height:32px; display:grid; place-items:center; color:#10150b; background:var(--accent); border-radius:9px; }
 .brand-accent { color:#1E88E5; }
-.brand-logo { display: block; width: 180px; height: auto; object-fit: contain; }
 .topbar-right { color:#788494; font-size:10px; font-weight:700; letter-spacing:1.5px; display:flex; align-items:center; gap:9px; }
 .status-dot,.eyebrow span,.live-dot { width:7px; height:7px; border-radius:50%; background:var(--accent); box-shadow:0 0 12px #a3e65577; }
 .intro { text-align:center; padding:65px 0 44px; }
